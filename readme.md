@@ -22,6 +22,6 @@ A lightweight, interactive command-line shell written in Rust. Built to explore 
 ### Build and Run
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo>.git
-cd <your-repo>
+git clone [https://github.com/](https://github.com/)Aidarkive/shell.git
+cd shell
 cargo run
